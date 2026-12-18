@@ -1,8 +1,8 @@
-# gus.today
+# gus.ninja
 
 Personal website and blog of Gustavo Siqueira, Software Engineer from Brazil.
 
-**Live Site**: [https://gus.today](https://gus.today)
+**Live Site**: [https://gus.ninja](https://gus.ninja)
 
 ## About
 

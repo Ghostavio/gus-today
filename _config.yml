@@ -14,7 +14,7 @@ title: Gustavo Siqueira #default["repository_name"]
 title_separator: " | " #default [" | "]
 subtitle: Software Engineer #default [your-repository-tagline]
 description: Personal website and blog of Gustavo Siqueira, Software Engineer from Brazil #default [your-repository-tagline]
-url: "https://gus.today" #See baseurl - On Github Pages you may leave it blank - If you use CNAME use your domain
+url: "https://gus.ninja" #See baseurl - On Github Pages you may leave it blank - If you use CNAME use your domain
 baseurl: "" #On Github Pages you may leave it blank. Have a look to: https://byparker.com/blog/2014/clearing-up-confusion-around-baseurl/
 repository: Ghostavio/gus-today # Needs to be set (e.g. dieghernan/chulapa)
 words_per_minute: 200 #default[200]

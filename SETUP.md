@@ -1,10 +1,10 @@
-# gus.today - Personal Website Setup
+# gus.ninja - Personal Website Setup
 
 ## Project Overview
 
 Personal website for Gustavo Siqueira (Software Engineer) built with Chulapa Jekyll Theme.
 
-**Live Site**: https://gus.today  
+**Live Site**: https://gus.ninja  
 **Repository**: https://github.com/Ghostavio/gus-today
 **Theme**: Chulapa by dieghernan  
 **Theme Docs**: https://dieghernan.github.io/chulapa/docs
@@ -132,7 +132,7 @@ Project description and your role/achievements.
 
 ### GitHub Pages Setup
 
-1. Add CNAME file with `gus.today`
+1. Add CNAME file with `gus.ninja`
 2. Configure DNS:
    - A records pointing to GitHub Pages IPs:
      - 185.199.108.153
@@ -144,7 +144,7 @@ Project description and your role/achievements.
 ### \_config.yml Settings
 
 ```yaml
-url: "https://gus.today"
+url: "https://gus.ninja"
 baseurl: ""
 repository: "Ghostavio/gus-today"
 ```

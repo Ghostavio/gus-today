@@ -1,4 +1,4 @@
-# Project Summary - gus.today
+# Project Summary - gus.ninja
 
 ## ✅ Setup Complete!
 
@@ -9,7 +9,7 @@ Your personal website is now fully configured and ready for development. Here's 
 ## 🎯 What's Been Configured
 
 ### Site Information
-- **Domain**: gus.today (CNAME file created)
+- **Domain**: gus.ninja (CNAME file created)
 - **Title**: Gustavo Siqueira
 - **Subtitle**: Software Engineer
 - **Location**: Brazil
@@ -154,7 +154,7 @@ The **Sunset** skin provides:
 
 ### GitHub Pages Configuration
 - ✅ Repository configured for GitHub Pages
-- ✅ Custom domain (gus.today) set in CNAME
+- ✅ Custom domain (gus.ninja) set in CNAME
 - ✅ GitHub Actions workflow included
 - ✅ Automatic deployment on push to main
 
@@ -310,7 +310,7 @@ bundle exec jekyll clean              # Clean build artifacts
 
 ## 🎉 Summary
 
-Your personal website **gus.today** is fully configured with:
+Your personal website **gus.ninja** is fully configured with:
 
 - ✅ Professional homepage with bio
 - ✅ Interactive career timeline with animations
