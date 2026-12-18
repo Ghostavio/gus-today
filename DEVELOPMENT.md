@@ -1,4 +1,4 @@
-# Development Guide - gus.today
+# Development Guide - gus.ninja
 
 ## Quick Start
 
@@ -140,7 +140,7 @@ Main site configuration. Changes require server restart.
 
 ```yaml
 # Development vs Production
-url: "https://gus.today"        # Production URL
+url: "https://gus.ninja"        # Production URL
 # url: "http://localhost:4000"  # Uncomment for local dev
 
 # Timezone
@@ -556,7 +556,7 @@ chore: Update dependencies
 
 1. **Add CNAME file**
    ```bash
-   echo "gus.today" > CNAME
+   echo "gus.ninja" > CNAME
    git add CNAME
    git commit -m "Add custom domain"
    git push
@@ -598,7 +598,7 @@ chore: Update dependencies
 
 ```bash
 # Check DNS propagation
-dig gus.today +noall +answer
+dig gus.ninja +noall +answer
 
 # Should show GitHub Pages IPs
 ```

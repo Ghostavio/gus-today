@@ -8,29 +8,31 @@
   <channel>
     <title>Gustavo Siqueira | Software Engineer</title>
     <generator>(c) Chulapa Jekyll Theme RSS generator</generator>
-    <link>https://gus.today/</link>
+    <link>https://gus.ninja/</link>
     <description>Personal website and blog of Gustavo Siqueira, Software Engineer from Brazil</description>
     <language>en-US</language>
     <copyright>(c) 2026, Gustavo Siqueira</copyright>
+    
     <pubDate>Mon, 25 Nov 2024 14:00:00 -0300</pubDate>
-    <lastBuildDate>Wed, 25 Nov 2026 04:11:27 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:43:57 -0300</lastBuildDate>
     <category>blog</category>
     <ttl>60</ttl>
-    <atom:link href="https://gus.today/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://gus.ninja/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <title>Gustavo Siqueira | Software Engineer</title>
       <url>https://github.com/Ghostavio.png</url>
-      <link>https://gus.today/</link>
+      <link>https://gus.ninja/</link>
       <description>Personal website and blog of Gustavo Siqueira, Software Engineer from Brazil</description>
     </image>
     
     <item>
+      <dc:creator>Gustavo Siqueira</dc:creator>
       <title>Welcome to My New Website</title>
       <description>&lt;h2 id=&quot;welcome&quot;&gt;Welcome!&lt;/h2&gt;</description>
-      <content:encoded>&lt;p&gt;First post on gus.today&lt;/p&gt;&lt;p&gt;1 min.&lt;/p&gt;
+      <content:encoded>&lt;p&gt;First post on gus.ninja&lt;/p&gt;&lt;p&gt;1 min.&lt;/p&gt;
       &lt;div&gt;&lt;h2 id=&quot;welcome&quot;&gt;Welcome!&lt;/h2&gt;
 
-&lt;p&gt;I’m excited to launch my new personal website at &lt;strong&gt;gus.today&lt;/strong&gt;! This site serves as a home for my professional timeline, technical blog, and eventually a Picture of the Day section.&lt;/p&gt;
+&lt;p&gt;I’m excited to launch my new personal website at &lt;strong&gt;gus.ninja&lt;/strong&gt;! This site serves as a home for my professional timeline, technical blog, and eventually a Picture of the Day section.&lt;/p&gt;
 
 &lt;h3 id=&quot;what-youll-find-here&quot;&gt;What You’ll Find Here&lt;/h3&gt;
 
@@ -75,7 +77,7 @@
   &lt;li&gt;&lt;a href=&quot;mailto:gustavo.anacleto@gmail.com&quot;&gt;Email&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/div&gt;</content:encoded>
-      <link>https://gus.today/blog/welcome/</link>
+      <link>https://gus.ninja/blog/welcome/</link>
       <category>posts</category>
       <category>announcement</category>
       <category>jekyll</category>
@@ -83,7 +85,7 @@
       <media:title type="plain">Welcome to My New Website</media:title>
       <media:content url="https://github.com/Ghostavio.png" medium="image" />
       <media:thumbnail url="https://github.com/Ghostavio.png" />
-      <guid isPermaLink="true">https://gus.today/blog/welcome/</guid>
+      <guid isPermaLink="true">https://gus.ninja/blog/welcome/</guid>
       <pubDate>Mon, 25 Nov 2024 14:00:00 -0300</pubDate>
       
     </item>

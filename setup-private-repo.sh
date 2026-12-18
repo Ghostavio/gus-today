@@ -27,7 +27,7 @@ echo "✅ Initialized git repository"
 cat > README.md << EOF
 # Picture of the Day Images
 
-This private repository contains images for the Picture of the Day feature on gus.today.
+This private repository contains images for the Picture of the Day feature on gus.ninja.
 
 ## Structure
 

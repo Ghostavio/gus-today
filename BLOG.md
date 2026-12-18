@@ -380,7 +380,7 @@ git push origin main
 - "Contributing to Open Source"
 
 ### Project Showcases
-- "Building gus.today: A Technical Overview"
+- "Building gus.ninja: A Technical Overview"
 - "Architecting a Scalable E-commerce Platform"
 - "From Idea to Production: A Case Study"
 

@@ -1,4 +1,4 @@
-# Getting Started with gus.today
+# Getting Started with gus.ninja
 
 Welcome! This guide will help you get started with your new personal website.
 
@@ -148,11 +148,11 @@ Your site is configured to deploy automatically via GitHub Actions.
 1. Go to your repository settings
 2. Navigate to **Pages**
 3. Source should be set to "GitHub Actions"
-4. Your site will be available at `https://gus.today`
+4. Your site will be available at `https://gus.ninja`
 
 ### Custom Domain Configuration
 
-1. The `CNAME` file already contains `gus.today`
+1. The `CNAME` file already contains `gus.ninja`
 2. Configure DNS at your domain registrar:
 
 **A Records:**

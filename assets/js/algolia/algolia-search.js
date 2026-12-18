@@ -30,9 +30,9 @@ function imgurl(p1) {
   if (p1 === undefined){
     return " "
   } else if (p1.indexOf("./") === 0) {
-    return p1.replace("./", "https://gus.today/");
+    return p1.replace("./", "https://gus.ninja/");
   } else if (p1.indexOf("/") === 0) {
-    return p1.replace("/", "https://gus.today/");
+    return p1.replace("/", "https://gus.ninja/");
   } else {
     return p1
   }
@@ -43,7 +43,7 @@ function parsecontent(hit) {
   const content = hit._highlightResult?.html?.value ?? hit.html ?? '';
   const excerpt = document.createElement('template');
   excerpt.innerHTML = content;
-  const pageUrl = new URL(resultUrl(hit.url), "https://gus.today/");
+  const pageUrl = new URL(resultUrl(hit.url), "https://gus.ninja/");
   excerpt.content.querySelectorAll('a[href]').forEach(link => {
     const href = link.getAttribute('href').trim();
     if (!href || /^(?:[a-z][a-z\d+.-]*:|\/)/i.test(href)) return;
@@ -69,7 +69,7 @@ if (img1 === undefined){
 
 function resultUrl(path) {
   if (/^(?:https?:)?\/\//i.test(path)) return path;
-  const base = "https://gus.today/";
+  const base = "https://gus.ninja/";
   return base.replace(/\/+$/, '') + '/' + path.replace(/^\/+/, '');
 }
 
